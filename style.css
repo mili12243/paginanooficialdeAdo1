@@ -1,0 +1,91 @@
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: rgb(47, 77, 77);
+      color: #f5f5f5;
+    }
+    header {
+      background: url('fondoado.jpg') center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      color: white;
+    }
+    header h1 {
+      font-size: 4rem;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.5rem;
+      margin-top: 1rem;
+    }
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .bio {
+      line-height: 1.6;
+    }
+    .cta {
+      background-color: #ff005c;
+      color: white;
+      padding: 1rem 2rem;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+      margin-top: 2rem;
+      transition: background 0.3s;
+    }
+    .cta:hover {
+      background-color: #e60050;
+    }
+    .spotify-embed {
+      margin-top: 2rem;
+      text-align: center;
+    }
+    .ado {
+      background-color: rgb(52, 90, 90);
+     text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+    }
+    .ado2{
+        background-color: rgb(47, 78, 78);
+    }
+   nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+      gap: 2rem;
+    }
+    nav .logo {
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #ff005c;
+    }
